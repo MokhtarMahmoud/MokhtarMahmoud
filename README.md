@@ -19,7 +19,7 @@ Building enterprise web apps, smart community platforms, e-commerce systems, and
 
 Full Stack Developer with **3 years of experience** delivering production web applications end to end, from a multi-tenant cloud ERP with ZATCA e-invoicing to smart community platforms, e-commerce systems, and real-time dashboards. Strong in **React & TypeScript** on the frontend and **Node.js/Express** on the backend.
 
-- 🏢 Full Stack Developer at **Eagle Hit** (Part-time) and Front-End Developer at **Perfect Solution**
+- 🏢 Full Stack Developer at **Eagle Hit**, previously Front-End Developer at **Perfect Solution**
 - 🧩 I own projects end to end: UI, API, database, and deployment (Nginx, PM2, GitHub Actions)
 - 💳 Integrated payment gateways: MyFatoorah, Stripe, PayPal
 - 🌍 Experienced in bilingual **Arabic/English (RTL/LTR)** apps with role-based access control
@@ -85,9 +85,9 @@ Full Stack Developer with **3 years of experience** delivering production web ap
 
 | Project | Description | Tech | Links |
 |---|---|---|---|
-| 🤖 **AI Voice Agent SaaS** *(In Progress)* | B2B platform running real-time AI agents for inbound and outbound calls, with a dashboard for agent setup and live analytics | Node.js, WebSockets, Twilio, Deepgram, ElevenLabs, React | — |
 | 🏘️ **EHub Smart Community Suite** | **EHub:** gate access, resident services, and facilities management. **E-Serve:** independent providers offering services to residents. **MODON:** multi-compound management for MODON Misr, each compound with its own facilities and staff | <!-- TODO: add tech stack --> | [EHub](https://dashboard.e-hub.tech/) • [E-Serve](https://dashboard.eserve.e-hub.tech/) • [MODON](https://modon-admin.bwl.e-hub.tech/) |
 | 🧾 **Al-Mohaseb Cloud ERP** | Multi-tenant accounting, inventory & POS with ZATCA Phase 1 & 2 e-invoicing, a real-time Kitchen Display System, and a drag-and-drop print designer | React, TypeScript, Redux Toolkit, Tailwind, shadcn/ui, Socket.IO | [Demo](https://dev.mohaseb-erp.com/) • [Tutorials](https://www.youtube.com/@mohaseb-erp) |
+| 🤖 **AI Voice Agent SaaS** *(In Progress)* | B2B platform running real-time AI agents for inbound and outbound calls, with a dashboard for agent setup and live analytics | Node.js, WebSockets, Twilio, Deepgram, ElevenLabs, React | — |
 | 🛡️ **Takaful Al-Arabiya Insurance** | Medical insurance platform with 5+ user roles, MyFatoorah payments, affiliate wallets, and QR-verified insurance cards | React, Redux Toolkit, Bootstrap, Chart.js | [Live](https://takaful.sale/) |
 | 🏠 **YOZYA Real Estate Platform** | Property, transport, and services ecosystem with live trip tracking and a role-based admin dashboard | React, Redux Toolkit, Firebase, FCM, MUI | [Live](https://yozya.com/) • [Dashboard](http://dashboard.yozya.com/) |
 | 🎫 **i8ght Platform & Ticketing** | Corporate platform, analytics dashboard, and support portal with SLA tracking and automated escalation | React, Node.js, Express, MUI | [Live](https://i8ght.com/) • [Dashboard](https://dashboard.i8ght.com/) • [Tickets](https://ticket.i8ght.com/) |
